@@ -1,4 +1,7 @@
 <?php
     echo "Hello Git HUB";
-    echo "Naruto";
+    echo "UP";
+    echo "And";
+    echo "down";
+    echo "neon";
 ?>
